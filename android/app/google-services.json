@@ -1,0 +1,112 @@
+{
+  "project_info": {
+    "project_number": "164135183914",
+    "project_id": "nook-fff96",
+    "storage_bucket": "nook-fff96.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164135183914:android:b19acffc7b28b0678cc553",
+        "android_client_info": {
+          "package_name": "app.sowedane.nook"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "164135183914-bg14febeg7qdoeus3rjhkqo3c23435g4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "app.sowedane.nook",
+            "certificate_hash": "ac281206f967e65600afb4e7d564005e5bf25e36"
+          }
+        },
+        {
+          "client_id": "164135183914-icbt4qrvs5jdgdtvgamglbugi2e1dvvc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "app.sowedane.nook",
+            "certificate_hash": "e414af472b2607e094700023f147930955ab84bb"
+          }
+        },
+        {
+          "client_id": "164135183914-53jj6qhuco6hvctgmusv7m4jd5c967bo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3dBrFf9Dkig32gAmaJlQKhw2R1Qt6R8o"
+        },
+        {
+          "current_key": "AIzaSyCpY3xuGSZxMMiCbXbkePgjGllhBV14-yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "164135183914-53jj6qhuco6hvctgmusv7m4jd5c967bo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "164135183914-8jcoiqldk39rv2k82o0tgrkv60t1r6io.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nookByTheDeccanForum"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164135183914:android:d4dd6187df992d3b8cc553",
+        "android_client_info": {
+          "package_name": "com.example.nook_by_the_deccan_forum"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "164135183914-21vfdfbm83amdt7dpkrhdl7j6392g4pn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nook_by_the_deccan_forum",
+            "certificate_hash": "e414af472b2607e094700023f147930955ab84bb"
+          }
+        },
+        {
+          "client_id": "164135183914-53jj6qhuco6hvctgmusv7m4jd5c967bo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3dBrFf9Dkig32gAmaJlQKhw2R1Qt6R8o"
+        },
+        {
+          "current_key": "AIzaSyCpY3xuGSZxMMiCbXbkePgjGllhBV14-yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "164135183914-53jj6qhuco6hvctgmusv7m4jd5c967bo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "164135183914-8jcoiqldk39rv2k82o0tgrkv60t1r6io.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nookByTheDeccanForum"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
